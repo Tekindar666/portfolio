@@ -1,3 +1,5 @@
+"use client";
+
 import { useState, type KeyboardEvent } from "react";
 import styles from "./stackList.module.css";
 import { stackCategories } from "./stackData";

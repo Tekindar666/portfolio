@@ -9,5 +9,5 @@
     "react/exhaustive-deps": "warn",
     "react/only-export-components": ["warn", { "allowConstantExport": true }]
   },
-  "ignorePatterns": ["dist/**", "src/routeTree.gen.ts"]
+  "ignorePatterns": [".next/**", "out/**", "next-env.d.ts"]
 }

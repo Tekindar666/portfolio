@@ -1,11 +1,9 @@
-import { getRouteApi, Link } from "@tanstack/react-router";
+import Link from "next/link";
+import type { BlogPost } from "../../lib/blog-catalog";
 import Markdown from "react-markdown";
-import styles from "../../routes/BlogPage.module.css";
+import styles from "./BlogPage.module.css";
 
-const postRoute = getRouteApi("/blog/$slug");
-
-export function BlogPostPage() {
-  const { post, content } = postRoute.useLoaderData();
+export function BlogPostPage({ post, content }: { post: BlogPost; content: string }) {
   return (
     <article className={styles.page}>
       <header>
@@ -15,7 +13,7 @@ export function BlogPostPage() {
       <div className={styles.content}>
         <Markdown skipHtml>{content}</Markdown>
       </div>
-      <Link className={styles.backLink} to="/blog">
+      <Link className={styles.backLink} href="/blog">
         ← All posts
       </Link>
     </article>

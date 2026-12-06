@@ -40,7 +40,6 @@
   border-radius: 999px;
 }
 
-/* data-status is a tanstack router exposed value */
 .header nav a[data-status="active"] {
   color: var(--color-text);
 }

@@ -1,12 +1,7 @@
-import { createFileRoute } from "@tanstack/react-router";
 import styles from "./AboutPage.module.css";
 import { StackList } from "../components/about/stackList";
 
-export const Route = createFileRoute("/")({
-  component: AboutPage,
-});
-
-function AboutPage() {
+export default function AboutPage() {
   return (
     <div>
       <h1 className={styles.heading}>About</h1>
